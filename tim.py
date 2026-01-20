@@ -1,1 +1,2 @@
-import python
+import os
+print("Never mind")
